@@ -1,0 +1,4 @@
+com\example\sso\model\User.class
+com\example\sso\Application.class
+com\example\sso\controller\AuthController.class
+com\example\sso\service\AuthService.class
